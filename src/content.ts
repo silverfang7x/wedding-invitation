@@ -1,6 +1,6 @@
 export const CONTENT = {
   gate: {
-    coupleNames: 'Tashika & Kaushal',
+    coupleNames: 'Kaushal & Tashika',
     tapPrompt: 'Tap to open',
     scrollCue: 'scroll',
   },
@@ -19,6 +19,8 @@ export const CONTENT = {
     salutation: 'Dear friends and family,',
     blessing:
       'With the boundless grace of the Almighty and the blessings of our ancestors',
+    body:
+      'With the boundless grace of the Almighty and the blessings of our ancestors, our home is filling with marigolds, music and joy. As the son of our family begins a new journey, our happiness is incomplete without you. Come, celebrate with us and bless the couple.',
   },
   bride: {
     label: 'Bride',
@@ -73,15 +75,19 @@ export const CONTENT = {
     assistanceHeading: 'NEED ASSISTANCE?',
     assistanceSubtext: 'For help with directions, parking, or golf cart transfers, call:',
     assistancePhones: [
-      { label: '63984 82241', href: 'tel:+916398482241' },
-      { label: '97192 44222', href: 'tel:+919719244222' },
+      { label: '74099 83295', href: 'tel:+917409983295' },
+      { label: '99583 76213', href: 'tel:+919958376213' },
     ],
     mapEmbedUrl:
       'https://maps.google.com/maps?q=I+LOVE+AGRA+photo+point,+Agra+-+Bah+Rd,+Basai+Khurd,+Tajganj,+Agra,+Uttar+Pradesh+282006&output=embed' as string,
     mapUrl: 'https://maps.app.goo.gl/ZNfi2ZFKf5ipQh7W7' as string,
   },
   signOff: 'With warm regards,',
-  familySignOff: 'Sharma Family',
+  familySignOff: 'Tiwari Family',
+  rsvp: {
+    label: 'RSVP',
+    names: ['Mr. D.K. Tiwari', 'Mr. Anil Tiwari'],
+  },
   creatorFooter: {
     prompt: 'Want a custom digital wedding invitation like this?',
     email: 'suryanshpandey603@gmail.com',

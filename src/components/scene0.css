@@ -413,7 +413,7 @@
 }
 
 .gate-medallion-name:last-child {
-  margin-top: 6px;
+  margin-top: 2px;
 }
 
 .gate-medallion-amp {
@@ -422,7 +422,7 @@
   font-weight: 500;
   line-height: 1;
   color: #a8843f;
-  margin: 0 0 2px;
+  margin: 3px 0 2px;
 }
 
 .gate-medallion-rule-wrap {

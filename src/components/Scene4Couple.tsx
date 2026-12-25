@@ -102,43 +102,7 @@ export function Scene4Couple() {
 
   return (
     <div ref={rootRef} className="s4-arches-wrap" aria-label="Bride and Groom">
-      {/* Arch 1: Bride */}
-      <section className="s4-arch-plate plate-9-16 melt-both" aria-label="Bride">
-        <img
-          src="/assets/scenes/s4-s5-arch-garden.webp"
-          alt=""
-          className="plate-img"
-          loading="lazy"
-        />
-        <div className="s4-safe-box">
-          <p className="s4-role s4-reveal-line">{CONTENT.bride.label}</p>
-          <h2 className="s4-name s4-reveal-line">{CONTENT.bride.name}</h2>
-
-          <div className="s4-family-block s4-reveal-line">
-            <p className="s4-relation">Grand Daughter of</p>
-            <p className="s4-elders">
-              Smt. Mithlesh Sharma &amp;
-              <br />
-              <span className="s4-nowrap">Late{'\u00A0'}Shri Ramprakash Sharma</span>
-            </p>
-          </div>
-
-          <div className="s4-family-block s4-reveal-line">
-            <p className="s4-relation">Daughter of</p>
-            <p className="s4-elders">
-              Smt. Rajni Sharma &amp;
-              <br />
-              <span className="s4-nowrap">Late{'\u00A0'}Shri Ravindra Sharma</span>
-            </p>
-          </div>
-
-          <div className="s4-reveal-line">
-            <GaneshMotif />
-          </div>
-        </div>
-      </section>
-
-      {/* Arch 2: Groom */}
+      {/* Arch 1: Groom */}
       <section className="s4-arch-plate plate-9-16 melt-both" aria-label="Groom">
         <img
           src="/assets/scenes/s4-s5-arch-garden.webp"
@@ -165,6 +129,42 @@ export function Scene4Couple() {
               Smt. Pratibha Tiwari &amp;
               <br />
               <span className="s4-nowrap">Shri Anil Tiwari</span>
+            </p>
+          </div>
+
+          <div className="s4-reveal-line">
+            <GaneshMotif />
+          </div>
+        </div>
+      </section>
+
+      {/* Arch 2: Bride */}
+      <section className="s4-arch-plate plate-9-16 melt-both" aria-label="Bride">
+        <img
+          src="/assets/scenes/s4-s5-arch-garden.webp"
+          alt=""
+          className="plate-img"
+          loading="lazy"
+        />
+        <div className="s4-safe-box">
+          <p className="s4-role s4-reveal-line">{CONTENT.bride.label}</p>
+          <h2 className="s4-name s4-reveal-line">{CONTENT.bride.name}</h2>
+
+          <div className="s4-family-block s4-reveal-line">
+            <p className="s4-relation">Grand Daughter of</p>
+            <p className="s4-elders">
+              Smt. Mithlesh Sharma &amp;
+              <br />
+              <span className="s4-nowrap">Late{'\u00A0'}Shri Ramprakash Sharma</span>
+            </p>
+          </div>
+
+          <div className="s4-family-block s4-reveal-line">
+            <p className="s4-relation">Daughter of</p>
+            <p className="s4-elders">
+              Smt. Rajni Sharma &amp;
+              <br />
+              <span className="s4-nowrap">Late{'\u00A0'}Shri Ravindra Sharma</span>
             </p>
           </div>
 

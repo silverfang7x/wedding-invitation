@@ -495,9 +495,9 @@ export function Scene0Gate({
             </svg>
             <span className="gate-medallion-ring" aria-hidden="true" />
             <div className="gate-medallion-names-stack">
-              <span className="gate-medallion-name">{CONTENT.bride.firstName}</span>
-              <span className="gate-medallion-amp" aria-hidden="true">&amp;</span>
               <span className="gate-medallion-name">{CONTENT.groom.firstName}</span>
+              <span className="gate-medallion-amp" aria-hidden="true">&amp;</span>
+              <span className="gate-medallion-name">{CONTENT.bride.firstName}</span>
             </div>
             <div className="gate-medallion-rule-wrap" aria-hidden="true">
               <span className="gate-medallion-rule" />

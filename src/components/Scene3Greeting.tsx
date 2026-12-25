@@ -130,7 +130,7 @@ export function Scene3Greeting() {
         </LineReveal>
         <div className="s3-rule" aria-hidden="true" />
         <LineReveal type="lines" className="s3-blessing" delay={0.1}>
-          With the boundless grace of the Almighty and the blessings of our ancestors, our home is filling with marigolds, music and joy. As a daughter of our family begins a new journey, our happiness is incomplete without you. Come, celebrate with us and bless the couple.
+          {CONTENT.greeting.body}
         </LineReveal>
         <img
           src="/art/mangal-kalash.webp"

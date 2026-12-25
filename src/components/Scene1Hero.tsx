@@ -183,12 +183,12 @@ export function Scene1Hero({
           <p className="s1-v1">{CONTENT.verses.v1}</p>
 
           <div className="s1-names">
-            <h1 className="s1-name s1-name--first ink-reveal">{CONTENT.bride.firstName}</h1>
+            <h1 className="s1-name s1-name--first ink-reveal">{CONTENT.groom.firstName}</h1>
             <span className="s1-amp-wrap" aria-hidden="true">
               <span className="s1-amp">&amp;</span>
               <span className="s1-amp-glint" />
             </span>
-            <h1 className="s1-name s1-name--second ink-reveal">{CONTENT.groom.firstName}</h1>
+            <h1 className="s1-name s1-name--second ink-reveal">{CONTENT.bride.firstName}</h1>
           </div>
 
           <p className="s1-date">{CONTENT.programme.date}, Agra</p>

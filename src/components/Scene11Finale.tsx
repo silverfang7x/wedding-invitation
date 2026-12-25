@@ -302,6 +302,17 @@ export function Scene11Finale({ onWatchAgain }: { onWatchAgain: () => void }) {
         <p className="s11-signoff">{CONTENT.signOff}</p>
         <p className="s11-names">{CONTENT.familySignOff}</p>
 
+        <div className="s11-rsvp">
+          <p className="s11-rsvp-label">{CONTENT.rsvp.label}</p>
+          <div className="s11-rsvp-names">
+            {CONTENT.rsvp.names.map((name) => (
+              <p key={name} className="s11-rsvp-name">
+                {name}
+              </p>
+            ))}
+          </div>
+        </div>
+
         <button type="button" className="s11-replay-btn" onClick={onWatchAgain}>
           Watch again
         </button>
