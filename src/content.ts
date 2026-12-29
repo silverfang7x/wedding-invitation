@@ -75,7 +75,7 @@ export const CONTENT = {
     assistanceHeading: 'NEED ASSISTANCE?',
     assistanceSubtext: 'For help with directions, parking, or golf cart transfers, call:',
     assistancePhones: [
-      { label: '74099 83295', href: 'tel:+917409983295' },
+      { label: '88003 32770', href: 'tel:+918800332770' },
       { label: '99583 76213', href: 'tel:+919958376213' },
     ],
     mapEmbedUrl:
